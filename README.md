@@ -1,11 +1,13 @@
-# Addons For Borya Mod
+# Addons For Borya Mod — старая версия
+
+> Архив версии до встроенного редактора. [Актуальная версия v3](https://github.com/jojomars228-gif/Addons-For-Borya-Mod/tree/main) работает без отдельного ресурспака.
 
 Аддон для Бори: уменьшенные анимированные светящиеся глаза, исправленная текстура лица и оригинальная причёска.
 
 ## Скачать
 
-- [Мод Бори — mcfriend-1.0.0.jar](https://github.com/jojomars228-gif/Addons-For-Borya-Mod/raw/refs/heads/main/mods/mcfriend-1.0.0.jar)
-- [Ресурспак — borya-only-animated-eyes.zip](https://github.com/jojomars228-gif/Addons-For-Borya-Mod/raw/refs/heads/main/resourcepacks/borya-only-animated-eyes.zip)
+- [Мод Бори — mcfriend-1.0.0.jar](https://github.com/jojomars228-gif/Addons-For-Borya-Mod/raw/refs/heads/legacy-before-appearance-v3/mods/mcfriend-1.0.0.jar)
+- [Ресурспак — borya-only-animated-eyes.zip](https://github.com/jojomars228-gif/Addons-For-Borya-Mod/raw/refs/heads/legacy-before-appearance-v3/resourcepacks/borya-only-animated-eyes.zip)
 
 ## Как установить
 
@@ -19,3 +21,4 @@
 На Windows папку Minecraft можно открыть через Win + R → `%appdata%\.minecraft`.
 
 Если установлена старая версия мода, удалите её перед установкой новой.
+
